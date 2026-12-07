@@ -82,12 +82,12 @@ a{color:#567542}a:hover{color:#40461c}
 .navlinks a{padding:10px 7px;font-size:13.5px}
 .hdr .cta-top{padding:10px 14px !important}
 }
-@media (min-width:981px) and (max-width:1130px){
-.hdr .cta-top{font-size:0 !important;padding:10px 12px !important}
-.hdr .cta-top img{margin-right:0 !important}
-}
 @media (max-width:980px){
 .menu-btn{display:flex}
+.navlinks{flex:1 1 100% !important}
+.cta-top{display:none !important}
+.cta-bottom{display:block}
+.foot{padding-bottom:78px}
 .navlinks{display:none;order:5;flex:1 1 100%;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:2px;padding:6px 0 10px;overflow:visible}
 .navlinks.open{display:flex}
 .navlinks a{padding:14px 14px;font-size:16px;border-radius:10px}
@@ -105,12 +105,9 @@ a{color:#567542}a:hover{color:#40461c}
 .hdr{gap:4px 10px !important}
 .jwl{margin-left:2px !important}
 .menu-btn{max-width:calc(100% - 205px);padding-left:13px !important;padding-right:13px !important}
-.cta-top{display:none}
-.cta-bottom{display:block}
 .rail{grid-template-columns:minmax(0,1fr) !important;gap:16px}
 .rail .wide{grid-column:auto}
 .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.foot{padding-bottom:78px}
 }
 @media (max-width:350px){#nav-now{display:none}}
 @media (prefers-reduced-motion:reduce){
@@ -126,20 +123,19 @@ html{scroll-behavior:auto}
 <div style="position: sticky; top: 0; z-index: 20; background: #567542; color: #ffffff; box-shadow: 0 2px 14px rgba(0, 0, 0, 0.18)">
 <div class="wrap hdr" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; padding-top: 10px; padding-bottom: 10px">
 <a class="cb" href="https://www.chanbrothers.com/" aria-label="Back to the Chan Brothers Travel website, chanbrothers.com" title="Back to chanbrothers.com" style="display: flex; align-items: center; flex: 0 0 auto"><img src="./assets/cf853706e02b747c9ac412745bfa9cd9.png" alt="Chan Brothers Travel, 60 years" width="1450" height="570" style="display: block"></a>
-<a href="#top" onClick="{{ nav.top }}" aria-label="Journey Within, to the start of this site" title="Journey Within" class="jwl" style="display: block; flex: 0 0 auto; margin-left: 6px"><img class="logo" src="./assets/e79d0f060f8726f419298de42ebc769a.png" alt="Journey Within: Restore, Relate, Reveal" width="1784" height="567" style="display: block"></a>
+<a href="#top" onClick="{{ nav.top }}" aria-label="Journey Within, to the start of this site" title="Journey Within" class="jwl" data-spy="top" style="display: block; flex: 0 0 auto; margin-left: 6px"><img class="logo" src="./assets/e79d0f060f8726f419298de42ebc769a.png" alt="Journey Within: Restore, Relate, Reveal" width="1784" height="567" style="display: block"></a>
 <button class="menu-btn" type="button" onClick="{{ toggleMenu }}" aria-expanded="{{ menuOpen }}" aria-controls="site-nav" style="flex: 0 1 auto; min-width: 0; margin-left: auto; align-items: center; gap: 10px; min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 2px solid #ffffff; background: none; color: #ffffff; font-family: Montserrat, sans-serif; font-size: 14px; font-weight: 700; cursor: pointer">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"><path d="M4 6.5h16"></path><path d="M4 12h16"></path><path d="M4 17.5h16"></path></svg>
 <span id="nav-now" style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Menu</span>
 </button>
 <nav id="site-nav" class="navlinks {{ menuCls }}" aria-label="Sections" style="flex: 1 1 auto; min-width: 0">
-<a href="#top" data-spy="top" onClick="{{ nav.top }}">Journey Within</a>
 <a href="#science" class="{{ navc.about }}" onClick="{{ go.about }}">About</a>
 <a href="#restore" class="{{ navc.restore }}" onClick="{{ go.restore }}">Private journeys</a>
 <a href="#journeys" class="{{ navc.relate }}" onClick="{{ go.relate }}">Small group journeys</a>
 <a href="#partners" class="{{ navc.partners }}" onClick="{{ go.partners }}">Partner journeys</a>
 <a href="#stories" data-spy="stories" onClick="{{ nav.stories }}">Stories</a>
+<a class="btn cta-top" aria-label="WhatsApp us" href="https://wa.me/6581290908?text=Hi,%20I%27d%20like%20to%20find%20out%20more%20about%20Journey%20Within." style="flex: 0 0 auto; margin-left: 10px; background: #ffffff; color: #40461c; text-decoration: none; font-weight: 700; font-size: 14px; padding: 11px 20px; border-radius: 999px"><img src="./assets/d58bc872bd793dba9ef5fc3e862a8af6.svg" alt="" width="20" height="20" style="display: inline-block; vertical-align: -4px; margin-right: 8px">WhatsApp us</a>
 </nav>
-<a class="btn cta-top" aria-label="WhatsApp us" href="https://wa.me/6581290908?text=Hi,%20I%27d%20like%20to%20find%20out%20more%20about%20Journey%20Within." style="flex: 0 0 auto; background: #ffffff; color: #40461c; text-decoration: none; font-weight: 700; font-size: 14px; padding: 11px 20px; border-radius: 999px"><img src="./assets/d58bc872bd793dba9ef5fc3e862a8af6.svg" alt="" width="20" height="20" style="display: inline-block; vertical-align: -4px; margin-right: 8px">WhatsApp us</a>
 </div>
 </div>
 
