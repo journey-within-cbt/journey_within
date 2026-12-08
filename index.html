@@ -504,9 +504,8 @@ html{scroll-behavior:auto}
 <span style="position: relative; display: block">
 <select class="pick" aria-label="Filter small group journeys by month" value="{{ fMonth }}" onChange="{{ pickMonth }}" style="font-family: Montserrat, sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; width: 100%; min-height: 46px; padding: 8px 42px 8px 18px; border-radius: 999px; border: 2px solid {{ mBorder }}; background-color: {{ mBg }}; color: {{ mFg }}">
 <option value="all">All 2027 (12)</option>
-<option value="mar">March · Bhutan</option>
 <option value="apr">April · Pu’er</option>
-<option value="may">May · Three Gorges, Switzerland, Sri Lanka</option>
+<option value="may">May · Three Gorges, Switzerland, Bhutan, Sri Lanka</option>
 <option value="sep">September · Vietnam, Norway</option>
 <option value="oct">October · Hokkaido, Jiangxi</option>
 <option value="nov">November · Jeolla, New Zealand, Fujian</option>
@@ -537,19 +536,6 @@ html{scroll-behavior:auto}
 
 <!-- Journey cards -->
 <div class="rail rv" style="grid-template-columns: repeat(auto-fill, minmax(320px, 1fr))">
-
-<article class="card" style="display: {{ sBhutan }}; flex-direction: column; background: #ffffff; border: 1px solid #dcd3bf; border-radius: 14px; overflow: hidden">
-<img src="./assets/7616e37eb93f2e2bf9a6a29f9c2aca36.jpg" alt="Tiger’s Nest monastery on its cliff in Bhutan" style="width: 100%; height: 210px; object-fit: cover; display: block">
-<div style="padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
-<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #7a6222">4 MAR 2027 · HIMALAYAN &amp; INDIAN SUBCONTINENT · 7 DAYS</p>
-<h3 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2">Bhutan</h3>
-<p style="margin: 0; font-size: 17px; font-style: italic; font-weight: 500; line-height: 1.5; color: #567542">“We travel because happiness is easier to understand in a country that measures it.”</p>
-<div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
-<button type="button" class="pill" onClick="{{ open.bhutan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,600*</p>
-</div>
-</div>
-</article>
 
 <article class="card" style="display: {{ sPuer }}; flex-direction: column; background: #ffffff; border: 1px solid #dcd3bf; border-radius: 14px; overflow: hidden">
 <img src="./assets/b7fb53f45e1e53d160a6f94898d94553.jpg" alt="Green mountains and terraced slopes above a river valley in Pu’er, Yunnan" style="width: 100%; height: 210px; object-fit: cover; object-position: 50% 60%; display: block">
@@ -590,6 +576,19 @@ html{scroll-behavior:auto}
 <h3 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2">Switzerland · The Alps</h3>
 <p style="margin: 0; font-size: 17px; font-style: italic; font-weight: 500; line-height: 1.5; color: #567542">“We travel because we want to breathe mountain air, walk among the Alps, and come home refreshed.”</p>
 <p style="margin: auto 0 0; padding-top: 18px; font-size: 15px; font-weight: 700; color: #5a5d3c">Itinerary coming soon</p>
+</div>
+</article>
+
+<article class="card" style="display: {{ sBhutan }}; flex-direction: column; background: #ffffff; border: 1px solid #dcd3bf; border-radius: 14px; overflow: hidden">
+<img src="./assets/7616e37eb93f2e2bf9a6a29f9c2aca36.jpg" alt="Tiger’s Nest monastery on its cliff in Bhutan" style="width: 100%; height: 210px; object-fit: cover; display: block">
+<div style="padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #7a6222">20 MAY 2027 · HIMALAYAN &amp; INDIAN SUBCONTINENT · 7 DAYS</p>
+<h3 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2">Bhutan</h3>
+<p style="margin: 0; font-size: 17px; font-style: italic; font-weight: 500; line-height: 1.5; color: #567542">“We travel because happiness is easier to understand in a country that measures it.”</p>
+<div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
+<button type="button" class="pill" onClick="{{ open.bhutan }}">View itinerary</button>
+<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,600*</p>
+</div>
 </div>
 </article>
 
@@ -2912,9 +2911,9 @@ html{scroll-behavior:auto}
 </sc-if>
 
 <sc-if value="{{ vBhutan }}" hint-placeholder-val="{{ false }}">
-<img src="./assets/709e135f3d47ec12082b1d40bda82aaf.webp" width="1655" height="7020" alt="7D Bhutan, Journey Within Relate itinerary, part 1 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
+<img src="./assets/45512a442a855bab005798d9c2efc6d7.webp" width="1655" height="7020" alt="7D Bhutan, Journey Within Relate itinerary, part 1 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
 <img loading="lazy" src="./assets/a734d9949af9788b75ece159397fad66.webp" width="1655" height="4680" alt="7D Bhutan, Journey Within Relate itinerary, part 2 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
-<img loading="lazy" src="./assets/23495abbd986e3f700475d248a220da5.webp" width="1655" height="4680" alt="7D Bhutan, Journey Within Relate itinerary, part 3 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
+<img loading="lazy" src="./assets/eea95aa210fb9d80b53e2e38927dac40.webp" width="1655" height="4680" alt="7D Bhutan, Journey Within Relate itinerary, part 3 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
 </sc-if>
 
 <sc-if value="{{ vSrilanka }}" hint-placeholder-val="{{ false }}">
@@ -3977,7 +3976,7 @@ class Component extends DCLogic {
       };
     });
     var cards = [
-      ['Bhutan', 'mar', 'him'], ['Puer', 'apr', 'nea'], ['Gorges', 'may', 'nea'], ['Swiss', 'may', 'eur'], ['SriLanka', 'may', 'him'],
+      ['Puer', 'apr', 'nea'], ['Gorges', 'may', 'nea'], ['Swiss', 'may', 'eur'], ['Bhutan', 'may', 'him'], ['SriLanka', 'may', 'him'],
       ['Vietnam', 'sep', 'sea'], ['Norway', 'sep', 'eur'], ['Hokkaido', 'oct', 'nea'], ['Wuyuan', 'oct', 'nea'],
       ['Jeolla', 'nov', 'nea'], ['Nz', 'nov', 'oce'], ['Fujian', 'nov', 'nea']
     ];
