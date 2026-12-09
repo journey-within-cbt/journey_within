@@ -938,22 +938,7 @@ html{scroll-behavior:auto}
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px">
 <p aria-live="polite" style="margin: 0; font-size: 14px; font-weight: 700; color: #5a5d3c">{{ rCount }}</p>
-<button type="button" class="pill ol" aria-expanded="{{ rWhyState }}" onClick="{{ rWhyToggle }}">{{ rWhyLabel }}</button>
 </div>
-<sc-if value="{{ rWhy }}" hint-placeholder-val="{{ false }}">
-<div style="background: #ffffff; border: 1px solid #dcd3bf; border-radius: 14px; padding: 24px 26px; max-width: 860px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.25">How to tell the journeys apart</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55">Under each name are the moments that journey is designed around. Two journeys in the same country can differ in price for five reasons.</p>
-<ol style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.6; display: flex; flex-direction: column; gap: 6px">
-<li><strong>How you travel.</strong> Self-drive costs least. A private driver-guide costs more, and a separate guide and driver more again, because the two of you share the whole cost.</li>
-<li><strong>Where you stay.</strong> Comfortable hotels are our base. Upscale and luxury hotels, lodges and camps raise the price.</li>
-<li><strong>The season.</strong> Journeys made for snow, northern lights or spring blossom are priced for that time of year.</li>
-<li><strong>What is inside.</strong> Cruise nights, scenic trains, safari drives and included meals add to the land price. Flights are not included.</li>
-<li><strong>The length.</strong> A shorter journey costs more per day, because the arrival, the departure and the special experiences are shared over fewer days.</li>
-</ol>
-<p style="margin: 0; font-size: 16px; line-height: 1.55">Every journey is a starting point. Tell us what matters to you and we will adjust the route, the hotels and the price.</p>
-</div>
-</sc-if>
 <sc-if value="{{ rNone }}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; font-size: 17px; line-height: 1.55">No journey here fits these choices yet. Tell us what you have in mind and we will shape one for you.</p>
 </sc-if>
@@ -1040,7 +1025,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fold dumplings with a hutong family, then feel wonderfully small on the Great Wall.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.beijing }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,610*</p>
 </div>
 </div>
 </article>
@@ -1053,7 +1037,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Make a lacquer fan with your own hands, and meet the Giant Buddha from the water.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.chengdu }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,080*</p>
 </div>
 </div>
 </article>
@@ -1066,7 +1049,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Rest over tea in an old park, then let the clear lakes of Jiuzhai Valley quiet the mind.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.sichuancq }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,910*</p>
 </div>
 </div>
 </article>
@@ -1079,7 +1061,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook dinner in a Chengdu home, and stand by water that has fed the plain for 2,000 years.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.chengdu8 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,460*</p>
 </div>
 </div>
 </article>
@@ -1092,7 +1073,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Share a hotpot table with the neighbours, then let the Yangtze carry you through the gorges.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.chongqing }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,960*</p>
 </div>
 </div>
 </article>
@@ -1105,7 +1085,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Learn an old craft at a Bai family’s table, and stand quietly beneath a snow mountain.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.dali }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,490*</p>
 </div>
 </div>
 </article>
@@ -1118,7 +1097,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Learn batik by the river, then climb in your own time to a great arch high in the mountain.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.fenghuang }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,700*</p>
 </div>
 </div>
 </article>
@@ -1131,7 +1109,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Pour tea the Teochew way and wake among the tulou, where many of our family stories began.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.fujianr }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,910*</p>
 </div>
 </div>
 </article>
@@ -1144,7 +1121,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook with a family in old Guangzhou, and watch evening settle over Shenzhen Bay.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.guangzhou }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,310*</p>
 </div>
 </div>
 </article>
@@ -1157,7 +1133,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Stone villages, tie-dye learnt by hand, and sandstone pillars that make worries feel small.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.guizhou }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,220*</p>
 </div>
 </div>
 </article>
@@ -1170,7 +1145,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Rest by West Lake, and brew Longjing tea with the family who grows it.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.hangzhou5 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,240*</p>
 </div>
 </div>
 </article>
@@ -1183,7 +1157,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fire tea by hand, try a few stitches of Suzhou silk, and feel the quiet pride of making.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.hzsuzhou }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,840*</p>
 </div>
 </div>
 </article>
@@ -1196,7 +1169,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Spend a night inside the water town of Wuzhen, and fold dumplings in a Shanghai home.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.hangzhou }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,510*</p>
 </div>
 </div>
 </article>
@@ -1209,7 +1181,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Drift down a forest river on a bamboo raft, and let the trees rest a tired mind.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.yichun }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,560*</p>
 </div>
 </div>
 </article>
@@ -1222,7 +1193,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fold dumplings with a farm family in Snow Town, and wake to frost on every tree.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.harbinne }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,150*</p>
 </div>
 </div>
 </article>
@@ -1235,7 +1205,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Garden mornings in Suzhou, tea fired by hand, and stone pillars that take your breath away.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.jiangnan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$8,460*</p>
 </div>
 </div>
 </article>
@@ -1248,7 +1217,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk among the watchtowers that emigrants built with money sent home, and stand on the wharf where their letters arrived.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.macau }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,270*</p>
 </div>
 </div>
 </article>
@@ -1261,7 +1229,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Begin in the quiet gardens of Suzhou, and share lunch with a tea family above West Lake.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.suzhou }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,770*</p>
 </div>
 </div>
 </article>
@@ -1274,7 +1241,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Arrive gently in green valleys, walk the old pilgrim path, and sit by a turquoise lake.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.tibet }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,460*</p>
 </div>
 </div>
 </article>
@@ -1287,7 +1253,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Lunch in a Tibetan family home, and a clear morning facing the highest peak in Sichuan.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.wsichuan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,520*</p>
 </div>
 </div>
 </article>
@@ -1300,7 +1265,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">An afternoon with a Tajik family on the Pamir plateau, beneath the ice of Muztagh Ata.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.xinjiang }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,410*</p>
 </div>
 </div>
 </article>
@@ -1313,7 +1277,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cross the Tianshan among desert poplars, and try a craft beside a maker in old Kashgar.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kashgar }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,890*</p>
 </div>
 </div>
 </article>
@@ -1326,7 +1289,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Pull noodles by hand, face two clay armies, and give a whole day to the peaks of Huashan.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.xian }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,770*</p>
 </div>
 </div>
 </article>
@@ -1339,7 +1301,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">First light on Jade Dragon Snow Mountain, and butter tea with a Tibetan family.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.yunnan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,730*</p>
 </div>
 </div>
 </article>
@@ -1352,7 +1313,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Make hoto noodles by hand beside Lake Kawaguchi, and watch Mt Fuji across still water.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kyoto }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,800*</p>
 </div>
 </div>
 </article>
@@ -1365,7 +1325,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Soak in Yufuin, paint porcelain in Arita, and keep a morning to remember in Nagasaki.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kyushu }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,920*</p>
 </div>
 </div>
 </article>
@@ -1378,7 +1337,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk under old cedars, make soba by hand, and sit a quiet morning where monks still train.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.nagano }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,430*</p>
 </div>
 </div>
 </article>
@@ -1391,7 +1349,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Soak in an old hot spring town, make washi by hand, and rise early for Fuji at first light.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.osaka }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$8,630*</p>
 </div>
 </div>
 </article>
@@ -1404,7 +1361,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk among the deer of Nara, whisk your own tea in Kyoto, and learn an old tie-dye craft.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.cjapan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,380*</p>
 </div>
 </div>
 </article>
@@ -1417,7 +1373,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Make soba by hand, soak in Gero, and walk the old forest road from Magome to Tsumago.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.takayama }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,520*</p>
 </div>
 </div>
 </article>
@@ -1430,7 +1385,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook lunch with a farm family in Tono, and stand small among the great cedars of Nikko.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.tohoku }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$10,370*</p>
 </div>
 </div>
 </article>
@@ -1443,7 +1397,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sleep by the river at a small onsen, paint a kokeshi doll, and see Matsushima from the water.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.njapan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,910*</p>
 </div>
 </div>
 </article>
@@ -1456,7 +1409,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook a Korean home meal side by side, and sit by a palace pond as the lights come on.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.busan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,110*</p>
 </div>
 </div>
 </article>
@@ -1469,7 +1421,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Stand at a temple on the rocks above the waves, and make rice cakes by hand on a farm.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.busanseoul }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,090*</p>
 </div>
 </div>
 </article>
@@ -1482,7 +1433,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Rest among tea fields, hear the story of the women divers, and stand on a crater’s rim.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.jeju }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,850*</p>
 </div>
 </div>
 </article>
@@ -1495,7 +1445,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk beneath the cherry blossoms of Jinhae while they last, and share a market table in Busan.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.jejuspring }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,920*</p>
 </div>
 </div>
 </article>
@@ -1508,7 +1457,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Make paper by hand in an old hanok quarter, and walk the fortress walls of Suwon.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.jeonju }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,010*</p>
 </div>
 </div>
 </article>
@@ -1521,7 +1469,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk a fir forest to a mountain temple, and make gochujang with a farmer near the border.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.pyeongchang }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,660*</p>
 </div>
 </div>
 </article>
@@ -1534,7 +1481,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Palace walks in the cold, rice cakes made by hand, and the hush of snow in Pyeongchang.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.seoulwinter }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,340*</p>
 </div>
 </div>
 </article>
@@ -1547,7 +1493,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Make kimchi side by side, set mother-of-pearl by hand, and sit a while with two old statues.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.seoul }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,400*</p>
 </div>
 </div>
 </article>
@@ -1560,7 +1505,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Ride the coastal train beside the Pacific, and make tofu by hand in a Rift Valley village.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.hualien }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,130*</p>
 </div>
 </div>
 </article>
@@ -1573,7 +1517,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Rake salt in Taiwan’s oldest salt field, and learn to drum side by side in Tainan.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kenting }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,160*</p>
 </div>
 </div>
 </article>
@@ -1586,7 +1529,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Make paper by hand in Puli, and wake to cool mountain air on a ranch in the hills.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.qingjing }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,000*</p>
 </div>
 </div>
 </article>
@@ -1599,7 +1541,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Share a Thao lunch by Sun Moon Lake, and walk among cypresses a thousand years old.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.alishan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,920*</p>
 </div>
 </div>
 </article>
@@ -1612,7 +1553,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Pound lei cha the Hakka way in Beipu, and stand among the steam vents of Yangmingshan.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.taiwanr }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,300*</p>
 </div>
 </div>
 </article>
@@ -1625,7 +1565,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Wake beside Sun Moon Lake, bake pineapple cakes, and sit for tea on an old trading street.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.yilan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,090*</p>
 </div>
 </div>
 </article>
@@ -1638,7 +1577,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sit with a herding family in their ger, and wake to first light on the dunes.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.mongolia }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,950*</p>
 </div>
 </div>
 </article>
@@ -1651,7 +1589,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Learn how sea salt is made from the people who make it, and climb to a cave where morning light falls on a royal pavilion.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.huahin }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,200*</p>
 </div>
 </div>
 </article>
@@ -1664,7 +1601,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Ride the old railway along the cliffs with local passengers, and spend a quiet morning with the story of the men who built it.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kanchanaburi }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,040*</p>
 </div>
 </div>
 </article>
@@ -1677,7 +1613,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Share a long lunch among the vines, and enter Thailand’s first national park at dawn as the forest wakes.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.khaoyai }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$960*</p>
 </div>
 </div>
 </article>
@@ -1690,7 +1625,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fold a krathong by hand, share a Lanna table, and watch the light fall over the old city from Doi Suthep.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.chiangrai }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,010*</p>
 </div>
 </div>
 </article>
@@ -1703,7 +1637,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Float through a river cave by lantern light, and watch the morning mist lift over the valley.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.pai }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,110*</p>
 </div>
 </div>
 </article>
@@ -1716,7 +1649,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Paddle through a low sea cave into a lagoon open to the sky, and cook dinner together on an island beach.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.phuket }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,030*</p>
 </div>
 </div>
 </article>
@@ -1729,7 +1661,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Share a long lunch in a royal house in Peliatan, and stand on the cliffs at Uluwatu as the sun goes down.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.bali }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$570*</p>
 </div>
 </div>
 </article>
@@ -1742,7 +1673,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Climb Padar at first light, and walk with a ranger where the Komodo dragons live.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.labuan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$690*</p>
 </div>
 </div>
 </article>
@@ -1755,7 +1685,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cycle through the rice fields of a Sasak village, share a meal from one tray, and climb to the valley below Mount Rinjani.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.lombok }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$590*</p>
 </div>
 </div>
 </article>
@@ -1768,7 +1697,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Watch silver worked by hand in Kotagede, and reach Borobudur early, before the day grows hot.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.yogya }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$740*</p>
 </div>
 </div>
 </article>
@@ -1781,7 +1709,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Take tea with a family in the water village, and watch a golden dome as the light fades.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.brunei }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,020*</p>
 </div>
 </div>
 </article>
@@ -1794,7 +1721,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Learn how palm sugar is made with a village family, and come to Angkor Wat at dawn.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.siemreap }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$650*</p>
 </div>
 </div>
 </article>
@@ -1807,7 +1733,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Try your hand at a potter’s wheel in Hoi An, and take the Perfume River at first light in Hue.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.hoian }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,390*</p>
 </div>
 </div>
 </article>
@@ -1820,7 +1745,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook Bhutan’s national dish with local hosts, and climb to the Tiger’s Nest when you are ready.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.bhutanr }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,860*</p>
 </div>
 </div>
 </article>
@@ -1833,7 +1757,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Roll bread beside the volunteers of a temple kitchen, then cross to the quiet of Bhutan.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.indbhu }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,230*</p>
 </div>
 </div>
 </article>
@@ -1846,7 +1769,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Wake on a houseboat on Dal Lake, and paint papier-mâché beside a Srinagar craftsman.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kashmir1 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,500*</p>
 </div>
 </div>
 </article>
@@ -1859,7 +1781,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Print cloth by hand in a village, and see the Taj Mahal at sunset and again at first light.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kashmir2 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,980*</p>
 </div>
 </div>
 </article>
@@ -1872,7 +1793,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Row out on Phewa Lake beneath the Annapurna peaks, and learn to paint a thangka.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.nepal }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,110*</p>
 </div>
 </div>
 </article>
@@ -1885,7 +1805,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Shape clay with a potter in Bhaktapur, then fly along the Himalaya to the Tiger’s Nest.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.nepalbhutan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,580*</p>
 </div>
 </div>
 </article>
@@ -1898,7 +1817,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Receive a monk’s blessing in Kandy, share a village family’s lunch, and pick tea by hand.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.srilankar }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,420*</p>
 </div>
 </div>
 </article>
@@ -1911,7 +1829,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Meet an eagle hunter and his bird, and help a Kyrgyz family raise their yurt.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kk9 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,030*</p>
 </div>
 </div>
 </article>
@@ -1924,7 +1841,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sit by a mountain lake that never freezes, and share dinner with a Dungan family.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kk10 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,900*</p>
 </div>
 </div>
 </article>
@@ -1937,7 +1853,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Bake bread with an Armenian family, and stand before Mount Ararat in the early light.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.caucasus }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,490*</p>
 </div>
 </div>
 </article>
@@ -1950,7 +1865,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sleep under a desert sky, make paper in Samarkand, and help raise a yurt in a mountain valley.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.stans }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$10,720*</p>
 </div>
 </div>
 </article>
@@ -1963,7 +1877,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Watch a master craftsman in Bukhara, and share plov from one great pot in Tashkent.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.uzbek }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,430*</p>
 </div>
 </div>
 </article>
@@ -1976,7 +1889,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Shape clay beside an Avanos potter, and end beneath the great dome of Hagia Sophia.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.cappadocia }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,240*</p>
 </div>
 </div>
 </article>
@@ -1989,7 +1901,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Rest in a blue mountain town, make something by hand in Fes, and walk the dunes of Erg Chebbi.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.morocco }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,620*</p>
 </div>
 </div>
 </article>
@@ -2002,7 +1913,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cross the creek on a wooden abra, and stand in the white courtyards of the Grand Mosque.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.dubai }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,910*</p>
 </div>
 </div>
 </article>
@@ -2015,7 +1925,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sail the Nile for four nights past old temples, and keep the pyramids for last.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.egyptnile }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,540*</p>
 </div>
 </div>
 </article>
@@ -2028,7 +1937,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Pick tea with a family in the hills of Rize, and cook at a family table in Tbilisi.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.tbilisi }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$9,360*</p>
 </div>
 </div>
 </article>
@@ -2041,7 +1949,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook in a grandmother’s kitchen, sleep in the desert of Wadi Rum, and walk into Petra.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.jordan }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$14,660*</p>
 </div>
 </div>
 </article>
@@ -2054,7 +1961,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sleep under the stars in the stone desert, then follow the valleys to the great dunes.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.marrakech }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,920*</p>
 </div>
 </div>
 </article>
@@ -2067,7 +1973,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sit on the Sahara dunes as the light fades, and spend unhurried time in a Berber home.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.tunisia }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,080*</p>
 </div>
 </div>
 </article>
@@ -2080,7 +1985,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Taste rye bread baked in the warm ground, and sit by a lagoon of glacier ice.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.iceland }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$9,220*</p>
 </div>
 </div>
 </article>
@@ -2093,7 +1997,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fold pastries by a lake, walk a forest valley, and shape marzipan in a medieval pharmacy.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.baltics }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,310*</p>
 </div>
 </div>
 </article>
@@ -2106,7 +2009,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Spend an afternoon on a working sheep farm, and walk into the mountains of Glencoe.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.britain }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$16,380*</p>
 </div>
 </div>
 </article>
@@ -2119,7 +2021,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Soak in a historic thermal bath, and take your time inside a great cathedral.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.budapest }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$7,030*</p>
 </div>
 </div>
 </article>
@@ -2132,7 +2033,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">A morning at sea with Lofoten fishermen, and an evening with reindeer herders in Lapland.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.norlap }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$19,080*</p>
 </div>
 </div>
 </article>
@@ -2145,7 +2045,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk the old paths between the monasteries of Meteora, and cook dinner with a Greek family.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.greece }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,990*</p>
 </div>
 </div>
 </article>
@@ -2158,7 +2057,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk the oak woods with a truffle hunter, and stand on the rebuilt bridge of Mostar.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.bled12 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,850*</p>
 </div>
 </div>
 </article>
@@ -2171,7 +2069,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Hunt truffles in the Istrian woods, and cook peka with a farm family in the hills.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.bled11 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$7,460*</p>
 </div>
 </div>
 </article>
@@ -2184,7 +2081,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">A day on the water at Lake Como, cliff paths in the Cinque Terre, and easy days in Amalfi.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.como }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$7,540*</p>
 </div>
 </div>
 </article>
@@ -2197,7 +2093,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Sit by the fire with reindeer herders, wait under the winter sky, then cook lunch in Paris.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.finparlon }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$10,180*</p>
 </div>
 </div>
 </article>
@@ -2210,7 +2105,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fall asleep under a glass roof in Lapland, with the whole northern sky above you.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.finnor }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$16,550*</p>
 </div>
 </div>
 </article>
@@ -2223,7 +2117,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Paint a tile by hand in Porto, and make pizza in a Neapolitan home.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.portitaly }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$9,800*</p>
 </div>
 </div>
 </article>
@@ -2236,7 +2129,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk between temples older than the pyramids, and cook the morning’s catch in Sicily.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.malta }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$9,600*</p>
 </div>
 </div>
 </article>
@@ -2249,7 +2141,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Two quiet days at Lourdes for the grotto and the evening procession, then on to Fátima.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.lourdes }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,390*</p>
 </div>
 </div>
 </article>
@@ -2262,7 +2153,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk the long beach at St Andrews, and sit at a carver’s bench in the Swiss mountains.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.scotswiss }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$14,140*</p>
 </div>
 </div>
 </article>
@@ -2275,7 +2165,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook paella beside a Valencia cook, and watch the evening light fall on the Alhambra.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.spain }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$11,960*</p>
 </div>
 </div>
 </article>
@@ -2288,7 +2177,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Dinner among the vines at a family tavern in Vienna, and wood carved by hand in Brienz.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.lucerne }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$8,060*</p>
 </div>
 </div>
 </article>
@@ -2301,7 +2189,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Roll apple strudel by hand in Salzburg, and walk beneath the cliffs of Lauterbrunnen.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.swissalps }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,780*</p>
 </div>
 </div>
 </article>
@@ -2314,7 +2201,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Watch the elephant herds cross beneath Kilimanjaro, and walk among zebras on a quiet island.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.amboseli }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,840*</p>
 </div>
 </div>
 </article>
@@ -2327,7 +2213,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Feel the spray of Victoria Falls, and give unhurried days to the Masai Mara.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.safrica }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$11,710*</p>
 </div>
 </div>
 </article>
@@ -2340,7 +2225,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk the land with a local guide, and stand where our earliest ancestors once lived.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kenya }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$10,860*</p>
 </div>
 </div>
 </article>
@@ -2353,7 +2237,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Feel the Nile roar at Murchison Falls, and spend one quiet hour with a family of mountain gorillas.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.murchison }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$7,260*</p>
 </div>
 </div>
 </article>
@@ -2366,7 +2249,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Cook a Cape Malay lunch with a Bo-Kaap family, and wake to the bush at Kruger.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.capetown }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$12,150*</p>
 </div>
 </div>
 </article>
@@ -2379,7 +2261,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk in the mist of the Falls, and stand before the ancient rock paintings of the San.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.vicfalls }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$11,680*</p>
 </div>
 </div>
 </article>
@@ -2392,7 +2273,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk among sea lions at Seal Bay, and fall asleep inside a safari park.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.adelaide }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,470*</p>
 </div>
 </div>
 </article>
@@ -2405,7 +2285,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk a headland with an Aboriginal guide, and stand among trees 2,000 years old.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.goldcoast }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,770*</p>
 </div>
 </div>
 </article>
@@ -2418,7 +2297,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Stand among the Pinnacles after dark, under a sky that makes worries feel small.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.kalbarri }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,450*</p>
 </div>
 </div>
 </article>
@@ -2431,7 +2309,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">A morning in the gardens with a First Peoples guide, and a long lunch among the vines.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.melbourne }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,390*</p>
 </div>
 </div>
 </article>
@@ -2444,7 +2321,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Ride an old steam train, and watch the light fade over the Twelve Apostles.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.melbgor }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,110*</p>
 </div>
 </div>
 </article>
@@ -2457,7 +2333,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Rest without a time difference: quiet bays on Rottnest and a morning in old Fremantle.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.perth4 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,570*</p>
 </div>
 </div>
 </article>
@@ -2470,7 +2345,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Pick fruit together in the Swan Valley, and walk among the Pinnacles in the late light.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.perth7 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,440*</p>
 </div>
 </div>
 </article>
@@ -2483,7 +2357,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Learn to ski together in the Snowy Mountains, and share the pride of a first run.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.snowy }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,820*</p>
 </div>
 </div>
 </article>
@@ -2496,7 +2369,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">A ferry to Manly, a long lunch among the vines, and the wide valleys of the Blue Mountains.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.sydney7 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,490*</p>
 </div>
 </div>
 </article>
@@ -2509,7 +2381,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Climb the Harbour Bridge together, and wait for the penguins of Phillip Island.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.sydney11 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,540*</p>
 </div>
 </div>
 </article>
@@ -2522,7 +2393,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Hunt truffles with a grower, and wait at dusk for the little penguins to come home.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.tasmania }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,810*</p>
 </div>
 </div>
 </article>
@@ -2535,7 +2405,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Watch for whales off Kaikōura, carve jade by hand, and look up at a truly dark sky.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.southisland }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,360*</p>
 </div>
 </div>
 </article>
@@ -2548,7 +2417,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Drift among icebergs beneath Aoraki, and meet the little penguins of Oamaru.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.dunedin }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,160*</p>
 </div>
 </div>
 </article>
@@ -2561,7 +2429,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Two nights beneath Aoraki Mt Cook, with an evening kept for the stars.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.wanaka }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$3,200*</p>
 </div>
 </div>
 </article>
@@ -2574,7 +2441,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Share a meal in a living Māori village, and drift among the icebergs of a glacier lake.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.nzr }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$6,020*</p>
 </div>
 </div>
 </article>
@@ -2587,7 +2453,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Weave flax by Lake Wakatipu, then walk beneath Aoraki and feel part of something larger.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.nz6 }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,150*</p>
 </div>
 </div>
 </article>
@@ -2600,7 +2465,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Drift beneath the glowworms of Waitomo, and share a meal cooked in the earth.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.napier }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,240*</p>
 </div>
 </div>
 </article>
@@ -2613,7 +2477,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">From glowworm caves to turquoise gorges, ending with two still nights in the mountains.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.arthurs }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$10,460*</p>
 </div>
 </div>
 </article>
@@ -2626,7 +2489,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">A Māori evening in Rotorua, the train across the Alps, and a day on the water at Milford Sound.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.westcoast }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$7,020*</p>
 </div>
 </div>
 </article>
@@ -2639,7 +2501,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Walk with an Indigenous guide, stand on a glacier, and sit by the still water of Maligne Lake.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.banff }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$9,930*</p>
 </div>
 </div>
 </article>
@@ -2652,7 +2513,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Share a maple meal at a family sugar shack, and sleep inside the old walls of Quebec.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.nyquebec }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$15,610*</p>
 </div>
 </div>
 </article>
@@ -2665,7 +2525,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Two days watching the land change from coast to mountain, through a glass-domed coach.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.rockym }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$13,770*</p>
 </div>
 </div>
 </article>
@@ -2678,7 +2537,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Soak in warm water under the hills, shape glass by hand, and wait for the northern lights.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.whitehorse }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,200*</p>
 </div>
 </div>
 </article>
@@ -2691,7 +2549,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Run with a team of sled dogs, and stand in the frozen stillness of Lake Louise.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.whwinter }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$7,130*</p>
 </div>
 </div>
 </article>
@@ -2704,7 +2561,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fish through the ice, snowshoe a quiet forest, and spend three nights under the northern sky.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.yellowknife }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$5,360*</p>
 </div>
 </div>
 </article>
@@ -2717,7 +2573,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Step ashore among Adélie penguins, and drift through the ice in the great quiet of Antarctica.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.weddell }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$21,510*</p>
 </div>
 </div>
 </article>
@@ -2730,7 +2585,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Fold empanadas with a home cook in Buenos Aires, then step onto the seventh continent.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.rioant }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$27,280*</p>
 </div>
 </div>
 </article>
@@ -2743,7 +2597,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Take your first tango steps at a neighbourhood milonga, then stand before Iguazu Falls.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.buenos }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$2,900*</p>
 </div>
 </div>
 </article>
@@ -2756,7 +2609,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Meet the families of the reed islands, and watch the sun go down over the salt flat.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.peru }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$4,290*</p>
 </div>
 </div>
 </article>
@@ -2769,7 +2621,6 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Learn how the weavers of Chinchero dye their wool, and sit before the ice of Perito Moreno.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.patagonia }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$15,690*</p>
 </div>
 </div>
 </article>
@@ -2782,24 +2633,15 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 15px; line-height: 1.5">Share lunch with a family on Lake Titicaca, and stand in the quiet of the great salt flat.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.uyuni }}">View itinerary</button>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$15,890*</p>
 </div>
 </div>
 </article>
 </div>
 
-<!-- Price note -->
+<!-- Closing note -->
 <div style="border-top: 1px solid #dcd3bf; padding-top: 22px; max-width: 760px; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 15px; font-weight: 700; line-height: 1.6">Every itinerary here is curated by our planners. Every photo is real, none AI-generated.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6">* Land price in Singapore dollars, per person, twin sharing, based on two travelling. Each itinerary is a starting point. The final itinerary, hotels and price are confirmed at booking.</p>
-<p style="margin: 0; font-size: 15px; font-weight: 700; line-height: 1.6">The following costs are excluded:</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.7">
-<li>Airfares and airport taxes</li>
-<li>Beverages where meals are included</li>
-<li>Travel insurance</li>
-<li>Visa (if required)</li>
-<li>Personal expenses such as gratuities, spa, laundry, telephone and bar bills, etc.</li>
-</ul>
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Each itinerary is a starting point. Tell us what matters to you, and we will shape the journey and share the price with you.</p>
 </div>
 
 </div>
@@ -3999,7 +3841,7 @@ class Component extends DCLogic {
     out.gBg = gl.bg; out.gFg = gl.fg; out.gBorder = gl.border;
     out.countLabel = count + (count === 1 ? ' journey' : ' journeys') + (filter === 'all' ? ' in 2027' : (RN[filter] ? ' · ' : ' in ') + names[filter]);
 
-    // Restore: private sample journeys. Key, title, days, region, countries visited. Photos, prices and itinerary images sit in the markup above
+    // Restore: private sample journeys. Key, title, days, region, countries visited. Photos and itinerary images sit in the markup above
     var R = [
       ['beijing', 'Beijing', 7, 'nea', ['China'], 'H3P2F2'],
       ['chengdu', 'Chengdu & Leshan', 6, 'nea', ['China'], 'M2F2'],
@@ -4222,9 +4064,6 @@ class Component extends DCLogic {
     out.pickRegion = function (e) { self.setState({ rfilter: val(e), rcountry: 'all', rmore: '' }); };
     out.pickCountry = function (e) { self.setState({ rcountry: val(e), rfilter: 'all', rmore: '' }); };
     out.pickLength = function (e) { self.setState({ rdur: val(e), rmore: '' }); };
-    out.rWhy = !!st.rwhy; out.rWhyState = st.rwhy ? 'true' : 'false';
-    out.rWhyLabel = st.rwhy ? 'Hide this note' : 'Why do prices differ?';
-    out.rWhyToggle = function () { self.setState({ rwhy: !self.state.rwhy }); };
     var rl = chipLook(rfilter !== 'all'), cl = chipLook(rcountry !== 'all'), dl = chipLook(rdur !== 'all');
     out.rBg = rl.bg; out.rFg = rl.fg; out.rBorder = rl.border;
     out.cBg = cl.bg; out.cFg = cl.fg; out.cBorder = cl.border;
