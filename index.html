@@ -572,10 +572,10 @@ html{scroll-behavior:auto}
 <article class="card" style="display: {{ sSwiss }}; flex-direction: column; background: #ffffff; border: 1px solid #dcd3bf; border-radius: 14px; overflow: hidden">
 <img src="./assets/fa2c8f325b890216dc4c72879e5a1ad4.jpg" alt="The Matterhorn reflected in a small alpine lake near Zermatt" style="width: 100%; height: 210px; object-fit: cover; object-position: 50% 40%; display: block">
 <div style="padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
-<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #7a6222">13 MAY 2027 · EUROPE · 11 DAYS</p>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #7a6222">12 MAY 2027 · EUROPE · 11 DAYS</p>
 <h3 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2">Switzerland · The Alps</h3>
-<p style="margin: 0; font-size: 17px; font-style: italic; font-weight: 500; line-height: 1.5; color: #567542">“We travel because we want to breathe mountain air, walk among the Alps, and come home refreshed.”</p>
-<p style="margin: auto 0 0; padding-top: 18px; font-size: 15px; font-weight: 700; color: #5a5d3c">Itinerary coming soon</p>
+<p style="margin: 0; font-size: 17px; font-style: italic; font-weight: 500; line-height: 1.5; color: #567542">“We travel because mountain air, warm water and easy laughter with new friends remind us how light life can feel.”</p>
+<button type="button" class="pill" onClick="{{ open.swiss }}" style="margin: auto 0 0; align-self: flex-start">View itinerary</button>
 </div>
 </article>
 
@@ -652,7 +652,7 @@ html{scroll-behavior:auto}
 <button type="button" class="pill" onClick="{{ open.jiangxi }}">View itinerary</button>
 <button type="button" class="pill ol" lang="zh-Hans" onClick="{{ open.jiangxiZh }}" aria-label="中文行程 (itinerary in Chinese)">中文行程</button>
 </div>
-<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,388*</p>
+<p style="margin: 0 0 0 auto; font-size: 15px; font-weight: 500; line-height: 1.4; color: #5a5d3c; text-align: right">From S$1,488*</p>
 </div>
 </div>
 </article>
@@ -683,7 +683,7 @@ html{scroll-behavior:auto}
 <article class="card" style="display: {{ sFujian }}; flex-direction: column; background: #ffffff; border: 1px solid #dcd3bf; border-radius: 14px; overflow: hidden">
 <img src="./assets/39cf55678d733396fef8474b4fcdabc2.jpg" alt="An old riverside town in southern Fujian at dusk, lights reflected in the water" style="width: 100%; height: 210px; object-fit: cover; object-position: 50% 55%; display: block">
 <div style="padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
-<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #7a6222">20 NOV 2027 · NORTH EAST ASIA · 8 DAYS</p>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #7a6222">23 NOV 2027 · NORTH EAST ASIA · 8 DAYS</p>
 <h3 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2">Fujian · Chaoshan</h3>
 <p style="margin: 0; font-size: 17px; font-style: italic; font-weight: 500; line-height: 1.5; color: #567542">“We travel not to go to more places, but to sit together again.”</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
@@ -2834,6 +2834,12 @@ html{scroll-behavior:auto}
 <img loading="lazy" src="./assets/f43aa25fee0ae05942cc242c70071a3f.webp" width="1656" height="7026" alt="11D Norway, Journey Within Relate itinerary, part 3 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
 </sc-if>
 
+<sc-if value="{{ vSwiss }}" hint-placeholder-val="{{ false }}">
+<img src="./assets/9269115c3fcbff11a4f70803d2eb6d7c.webp" width="1656" height="7026" alt="11D Switzerland, Journey Within Relate itinerary, part 1 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
+<img loading="lazy" src="./assets/87b5ca5c40da731e771b6403e170894a.webp" width="1656" height="7026" alt="11D Switzerland, Journey Within Relate itinerary, part 2 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
+<img loading="lazy" src="./assets/1b744813b04bcd9a0ac74c4cd3967781.webp" width="1656" height="7026" alt="11D Switzerland, Journey Within Relate itinerary, part 3 of 3" style="width: 100%; height: auto; display: block; background: #fcf8f3">
+</sc-if>
+
 <sc-if value="{{ vTaiwan }}" hint-placeholder-val="{{ false }}">
 <img src="./assets/da71529c623607e0a1d5f6e7087a17c0.webp" width="1655" height="4680" alt="5D Taiwan, Journey Within Reveal Father and Child Edition itinerary, part 1 of 2" style="width: 100%; height: auto; display: block; background: #fcf8f3">
 <img loading="lazy" src="./assets/43e8209dae515689546352315f322106.webp" width="1655" height="4680" alt="5D Taiwan, Journey Within Reveal Father and Child Edition itinerary, part 2 of 2" style="width: 100%; height: auto; display: block; background: #fcf8f3">
@@ -4085,6 +4091,7 @@ class Component extends DCLogic {
       korea: '8D Southwest Korea · Journey Within Relate',
       nz: '12D New Zealand South Island · Journey Within Relate',
       norway: '11D Norway · Journey Within Relate',
+      swiss: '11D Switzerland · Journey Within Relate',
       jiangxi: '8D Jiangxi · Journey Within Relate',
       fujian: '8D Fujian · Chaoshan · Journey Within Relate',
       gorges: '9D Yangtze Three Gorges · Journey Within Relate',
@@ -4111,7 +4118,7 @@ class Component extends DCLogic {
     // Itinerary addresses: key -> [page, name in the address]
     var links = {};
     R.forEach(function (r) { links[r[0]] = ['restore', (r[2] + 'd-' + r[1]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')]; });
-    ['bhutan', 'srilanka', 'hokkaido', 'jiangxi', 'fujian', 'gorges', 'puer', 'vietnam', 'korea', 'nz', 'norway'].forEach(function (k) { links[k] = ['relate', k]; });
+    ['bhutan', 'srilanka', 'hokkaido', 'jiangxi', 'fujian', 'gorges', 'puer', 'vietnam', 'korea', 'nz', 'norway', 'swiss'].forEach(function (k) { links[k] = ['relate', k]; });
     ['jiangxi', 'fujian', 'gorges', 'puer'].forEach(function (k) { links[k + 'Zh'] = ['relate', k + '-zh']; });
     ['taiwan', 'jingdezhen', 'footsteps', 'penang', 'roots', 'nightingale', 'sleep', 'education'].forEach(function (k) { links[k] = ['partners', k]; });
     this._links = links;
