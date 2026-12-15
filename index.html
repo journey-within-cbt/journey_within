@@ -295,7 +295,7 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 3px; line-height: 1.4; color: #7a6222">COME ALIVE</p>
 <p style="margin: 0; font-family: Caveat, cursive; font-size: 24px; line-height: 1; color: #567542">I travel</p>
 <h3 style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.25">To try something I have never done.</h3>
-<p style="margin: 0 0 6px; font-size: 15px; line-height: 1.55; color: #5a5d3c">Paddle a sea canoe into hidden lagoons in Phang Nga Bay, or cycle and camp by Sun Moon Lake.</p>
+<p style="margin: 0 0 6px; font-size: 15px; line-height: 1.55; color: #5a5d3c">Paddle a sea canoe into hidden lagoons, slide down white dunes, or cycle and camp by Sun Moon Lake.</p>
 <button type="button" class="pill ol" onClick="{{ why.adventure }}" aria-label="See Come alive journeys" style="margin: auto 0 0; align-self: flex-start">Come alive</button>
 </div>
 </article>
@@ -318,7 +318,7 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-family: Caveat, cursive; font-size: 24px; line-height: 1; color: #567542">I travel</p>
 <h3 style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.25">To be fully there for my child.</h3>
 <p style="margin: 0 0 6px; font-size: 15px; line-height: 1.55; color: #5a5d3c">A few days together, with nothing else asking for your attention.</p>
-<button type="button" class="pill ol" onClick="{{ why.father }}" aria-label="See Father &amp; Child Edition" style="margin: auto 0 0; align-self: flex-start">Father &amp; Child Edition</button>
+<button type="button" class="pill ol" onClick="{{ why.father }}" aria-label="See Growing together journeys" style="margin: auto 0 0; align-self: flex-start">Growing together</button>
 </div>
 </article>
 
@@ -384,7 +384,15 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 3px; color: #e9dfc4">SINCE 1965</p>
 <h2 id="since-home-h" style="margin: 0; font-size: clamp(19px, 2vw, 23px); font-weight: 500; line-height: 1.4">Journey Within is by Chan Brothers Travel. We have taken Singapore travellers to the world since 1965.</h2>
 </div>
-<a class="pill lt" href="https://vimeo.com/1104397924" target="_blank" rel="noopener" aria-label="Watch our 60-year story, a short film on Vimeo (opens in a new tab)">Watch our 60-year story</a>
+<button type="button" class="pill lt" onClick="{{ filmGo }}" aria-expanded="{{ filmX }}">{{ filmLabel }}</button>
+<sc-if value="{{ filmHome }}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1 1 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 6px">
+<div style="position: relative; width: 100%; max-width: 880px; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #000000">
+<iframe src="https://player.vimeo.com/video/1104397924?autoplay=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="Chan Brothers Travel, our 60-year story, a short film" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0"></iframe>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #e9dfc4; text-align: center">If the film does not play here, <a href="https://vimeo.com/1104397924" target="_blank" rel="noopener" style="color: #ffffff; font-weight: 700; text-decoration: none">open it on Vimeo</a>.</p>
+</div>
+</sc-if>
 </div>
 </section>
 
@@ -463,7 +471,15 @@ html{scroll-behavior:auto}
 <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 3px; color: #e9dfc4">SINCE 1965</p>
 <h2 id="since-h" style="margin: 0; font-size: clamp(19px, 2vw, 23px); font-weight: 500; line-height: 1.4">Journey Within is by Chan Brothers Travel. We have taken Singapore travellers to the world since 1965.</h2>
 </div>
-<a class="pill lt" href="https://vimeo.com/1104397924" target="_blank" rel="noopener" aria-label="Watch our 60-year story, a short film on Vimeo (opens in a new tab)">Watch our 60-year story</a>
+<button type="button" class="pill lt" onClick="{{ filmGo }}" aria-expanded="{{ filmX }}">{{ filmLabel }}</button>
+<sc-if value="{{ filmAbout }}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1 1 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 6px">
+<div style="position: relative; width: 100%; max-width: 880px; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #000000">
+<iframe src="https://player.vimeo.com/video/1104397924?autoplay=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" title="Chan Brothers Travel, our 60-year story, a short film" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0"></iframe>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #e9dfc4; text-align: center">If the film does not play here, <a href="https://vimeo.com/1104397924" target="_blank" rel="noopener" style="color: #ffffff; font-weight: 700; text-decoration: none">open it on Vimeo</a>.</p>
+</div>
+</sc-if>
 </div>
 </section>
 
@@ -2403,7 +2419,7 @@ html{scroll-behavior:auto}
 <div style="padding: 22px 24px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto">
 <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; line-height: 1.6; color: #7a6222">OCEANIA · AUSTRALIA · 5 DAYS</p>
 <h4 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2">Perth, Cervantes &amp; Rottnest</h4>
-<p style="margin: 0; font-size: 15px; line-height: 1.5">Watch dusk fall over the Pinnacles, and cycle a car-free island where quokkas roam.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5">Slide down white dunes at Lancelin, sleep under canvas, and cycle a car-free island where quokkas roam.</p>
 <div style="margin: auto 0 0; padding-top: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
 <button type="button" class="pill" onClick="{{ open.perth5 }}">View itinerary</button>
 </div>
@@ -3520,8 +3536,8 @@ html{scroll-behavior:auto}
 </sc-if>
 
 <sc-if value="{{ vr.perth5 }}" hint-placeholder-val="{{ false }}">
-<img src="./assets/f0d3acb3e7cccdd95ced3d8e00d0c074.webp" width="1656" height="4684" alt="5D Perth, Cervantes &amp; Rottnest, Journey Within Restore itinerary, part 1 of 2" style="width: 100%; height: auto; display: block; background: #fcf8f3">
-<img loading="lazy" src="./assets/27ff1569ac6aeea2e183fa7252cd161a.webp" width="1656" height="4684" alt="5D Perth, Cervantes &amp; Rottnest, Journey Within Restore itinerary, part 2 of 2" style="width: 100%; height: auto; display: block; background: #fcf8f3">
+<img src="./assets/4f4c1eac7c9678b54f4c2512d64f9e01.webp" width="1656" height="4678" alt="5D Perth, Cervantes &amp; Rottnest, Journey Within Restore itinerary, part 1 of 2" style="width: 100%; height: auto; display: block; background: #fcf8f3">
+<img loading="lazy" src="./assets/8dbcaf48f25163f62d1b29d4e6cd9b8f.webp" width="1656" height="4678" alt="5D Perth, Cervantes &amp; Rottnest, Journey Within Restore itinerary, part 2 of 2" style="width: 100%; height: auto; display: block; background: #fcf8f3">
 </sc-if>
 
 <sc-if value="{{ vr.perth7 }}" hint-placeholder-val="{{ false }}">
@@ -3666,7 +3682,7 @@ html{scroll-behavior:auto}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { view: 'home', filter: 'all', rfilter: 'all', rdur: 'all', rcountry: 'all', rtheme: 'all', rmore: '', rwhy: false, viewer: '', menu: false, zoom: false, ed: '' };
+    this.state = { view: 'home', filter: 'all', rfilter: 'all', rdur: 'all', rcountry: 'all', rtheme: 'all', rmore: '', rwhy: false, viewer: '', menu: false, zoom: false, ed: '', film: '' };
   }
 
   componentDidMount() {
@@ -3808,7 +3824,7 @@ class Component extends DCLogic {
       if (this._linked && homeIds[h] && ((st.view || 'home') !== 'home' || st.viewer)) {
         try { document.body.style.overflow = ''; } catch (err) {}
         this._to = h || 'top';
-        this.setState({ view: 'home', viewer: '', menu: false, zoom: false, filter: 'all', rfilter: 'all', rcountry: 'all', rdur: 'all', rtheme: 'all', rmore: '', rwhy: false });
+        this.setState({ view: 'home', viewer: '', film: '', menu: false, zoom: false, filter: 'all', rfilter: 'all', rcountry: 'all', rdur: 'all', rtheme: 'all', rmore: '', rwhy: false });
       }
       return;
     }
@@ -3821,6 +3837,7 @@ class Component extends DCLogic {
     var moved = (st.view || 'home') !== view;
     if (moved) this._to = pages[view][1];
     var next = { view: view, viewer: key, menu: false, zoom: false };
+    if (moved) next.film = '';
     // arriving from another page (the Back button, or a forwarded link) starts with no filters set
     if (moved) { next.filter = 'all'; next.rfilter = 'all'; next.rcountry = 'all'; next.rdur = 'all'; next.rtheme = 'all'; next.rmore = ''; next.rwhy = false; }
     this.setState(next);
@@ -3881,19 +3898,26 @@ class Component extends DCLogic {
         if (e && e.preventDefault) e.preventDefault();
         self._to = id;
         // a fresh page starts with no filters set
-        self.setState({ view: v, menu: false, ed: '', filter: 'all', rfilter: 'all', rcountry: 'all', rdur: 'all', rtheme: 'all', rmore: '', rwhy: false });
+        self.setState({ view: v, film: '', menu: false, ed: '', filter: 'all', rfilter: 'all', rcountry: 'all', rdur: 'all', rtheme: 'all', rmore: '', rwhy: false });
         self._go(v, '');
       };
     }
     out.isHome = view === 'home';
+    // The 60-year film plays on the page: the player is only loaded when the button is pressed, on the page where it was pressed
+    var filmOn = st.film === view;
+    out.filmHome = filmOn && view === 'home';
+    out.filmAbout = filmOn && view === 'about';
+    out.filmX = filmOn ? 'true' : 'false';
+    out.filmLabel = filmOn ? 'Close the film' : 'Watch our 60-year story';
+    out.filmGo = function () { self.setState({ film: filmOn ? '' : view }); };
     out.isAboutPage = view === 'about';
     out.isRestorePage = view === 'restore';
     out.isRelatePage = view === 'relate';
     out.isPartnersPage = view === 'partners';
     out.go = { home: jump('home', 'top'), ways: jump('home', 'ways'), about: jump('about', 'science'), restore: jump('restore', 'restore'), relate: jump('relate', 'journeys'), partners: jump('partners', 'partners') };
-    function door(theme) { return function (e) { if (e && e.preventDefault) e.preventDefault(); self._to = 'themes'; self.setState({ view: 'restore', menu: false, rfilter: 'all', rcountry: 'all', rdur: 'all', rtheme: theme, rmore: '' }); self._go('restore', ''); }; }
-    function edDoor(key) { return function (e) { if (e && e.preventDefault) e.preventDefault(); self._to = 'ed-' + key; self.setState({ view: 'partners', menu: false, ed: key }); self._go('partners', ''); }; }
-    out.why = { awe: door('N'), wild: door('A'), path: door('O'), adventure: door('X'), art: edDoor('art'), father: edDoor('father'), roots: edDoor('roots'), sleep: edDoor('sleep') };
+    function door(theme) { return function (e) { if (e && e.preventDefault) e.preventDefault(); self._to = 'themes'; self.setState({ view: 'restore', film: '', menu: false, rfilter: 'all', rcountry: 'all', rdur: 'all', rtheme: theme, rmore: '' }); self._go('restore', ''); }; }
+    function edDoor(key) { return function (e) { if (e && e.preventDefault) e.preventDefault(); self._to = 'ed-' + key; self.setState({ view: 'partners', film: '', menu: false, ed: key }); self._go('partners', ''); }; }
+    out.why = { awe: door('N'), wild: door('A'), path: door('O'), adventure: door('X'), art: edDoor('art'), father: door('C'), roots: edDoor('roots'), sleep: edDoor('sleep') };
     var edNow = (self.state || {}).ed || '';
     out.edr = {};
     ['roots', 'team', 'father', 'art', 'footsteps', 'nightingale', 'sleep', 'education'].forEach(function (k) { out.edr[k] = edNow === k ? '3px solid #8d722b' : 'none'; });
@@ -4061,7 +4085,7 @@ class Component extends DCLogic {
       ['melbourne', 'Melbourne', 4, 'oce', ['Australia'], 'F3'],
       ['melbgor', 'Melbourne, Great Ocean Road & Yarra Valley', 6, 'oce', ['Australia'], 'F3G2S3'],
       ['perth4', 'Perth & Rottnest', 4, 'oce', ['Australia'], 'S3'],
-      ['perth5', 'Perth, Cervantes & Rottnest', 5, 'oce', ['Australia'], 'S3D2'],
+      ['perth5', 'Perth, Cervantes & Rottnest', 5, 'oce', ['Australia'], 'S3D2X3C3'],
       ['perth7', 'Perth, Rottnest & the Pinnacles', 7, 'oce', ['Australia'], 'G1S3'],
       ['snowy', 'Sydney & the Snowy Mountains', 8, 'oce', ['Australia'], 'N2W2'],
       ['sydney7', 'Sydney, Blue Mountains & Hunter Valley', 7, 'oce', ['Australia'], 'F3N2S2'],
@@ -4121,7 +4145,7 @@ class Component extends DCLogic {
     var TH = {H: 'Heritage & history', P: 'Temples & sacred places', M: 'Local life & craft', F: 'Food, tea & wine', N: 'Mountains & lakes', G: 'Forests & countryside', S: 'Coast & islands', A: 'Wildlife & animals', W: 'Snow, ice & northern lights', D: 'Desert & Silk Road', R: 'Hot springs & baths', X: 'Come alive', C: 'Growing together', O: 'Off the beaten path'};
     // Themes, in the order of the picker. Under each, its journeys: strongest first (the digit after each letter in R: 3 the heart of the journey, 2 a main part, 1 one activity).
     var TORD = 'NSAWGFMHPDRXCO'.split('');
-    var TO = {N: 'banff swissalps wanaka kk10 nepal peru rockym arthurs xinjiang taiwanr nz6 como westcoast alishan kk9 wsichuan southisland kashmir1 sichuancq kashmir2 finnor tibet gaomei8 patagonia yilan chongqing nzr yunnan norlap amboseli sydney7 bled11 snowy bled12 dali lucerne dunedin tasmania kashgar stans osaka morocco kyoto britain lourdes fenghuang jeju whwinter scotswiss yellowknife njapan taichung5 bhutan10 xian kalbarri uyuni yogya marrakech iceland hualien capetown tohoku kenya guizhou jiangnan', S: 'como labuan greece bali jeju kalbarri phuket adelaide lombok goldcoast bled12 melbgor kenting perth4 malta perth7 bled11 perth5 sydney11 southisland peru sydney7 norlap portitaly busan tunisia finnor westcoast huahin jeonju hualien dunedin yilan capetown jejuspring fujianr tbilisi srilankar lourdes pyeongchang njapan safrica taichung5 busanseoul gaomei8', A: 'kenya murchison labuan weddell adelaide vicfalls amboseli rioant safrica capetown whitehorse tasmania whwinter chengdu8 brunei finnor dunedin finparlon southisland norlap khaoyai sichuancq nepal cjapan sydney11 kk9 napier yellowknife', W: 'yellowknife norlap iceland weddell seoulwinter finparlon whwinter harbinne whitehorse rioant finnor snowy banff nzr patagonia westcoast scotswiss dali dunedin yunnan wsichuan xinjiang', G: 'tasmania takayama khaoyai mongolia murchison goldcoast yichun alishan pai qingjing pyeongchang bhutanr lombok macau kashmir1 wsichuan buenos bali kyushu rioant nagano dali taichung5 napier taiwanr melbgor gaomei8 bhutan10 baltics sydney11 vicfalls perth7 nepalbhutan indbhu adelaide', F: 'spain tbilisi napier melbourne sydney7 caucasus chongqing melbgor guangzhou nz6 qingjing southisland xian wanaka phuket jejuspring budapest sichuancq kyoto indbhu jordan khaoyai chengdu greece chengdu8 nepalbhutan hangzhou bled11 malta beijing bhutanr lucerne busan morocco safrica cappadocia capetown yilan yunnan patagonia seoulwinter finparlon harbinne uyuni baltics portitaly pai', M: 'mongolia hoian uzbek takayama morocco jeonju hangzhou5 cappadocia kashgar nagano fenghuang guizhou jiangnan dali gzjdz scotswiss cjapan xian lucerne chengdu njapan kashmir2 qingjing hzsuzhou kashmir1 yilan kyoto portitaly kenting srilankar stans suzhou bhutanr kyushu yunnan kenya fujianr caucasus xinjiang kk9 hualien uyuni peru kk10 nzr bhutan10 spain seoul osaka jeju taichung5 tohoku gaomei8', H: 'egyptnile jordan siemreap greece uzbek hoian seoul yogya beijing budapest malta caucasus baltics busan xian britain morocco tunisia macau stans fujianr spain cappadocia indbhu tbilisi uyuni kanchanaburi patagonia jeonju hangzhou5 nyquebec seoulwinter harbinne lucerne kashgar bled12 hzsuzhou bled11 scotswiss xinjiang srilankar jiangnan kyushu swissalps suzhou portitaly yunnan osaka gzjdz kashmir1 tibet marrakech guizhou kashmir2 fenghuang guangzhou phuket como iceland chengdu8 finparlon hangzhou buenos', P: 'bhutanr siemreap kyoto srilankar lourdes yogya tibet chiangrai egyptnile nepalbhutan caucasus bali tohoku bhutan10 brunei dubai malta beijing busanseoul indbhu tbilisi nagano greece jordan nepal cjapan wsichuan cappadocia mongolia lombok hzsuzhou huahin guangzhou budapest qingjing britain', D: 'jordan uzbek tunisia mongolia morocco dubai stans marrakech kashgar xinjiang kalbarri perth5', R: 'takayama budapest njapan kyushu tohoku finparlon osaka hualien tunisia whitehorse marrakech cappadocia nagano siemreap harbinne fenghuang jiangnan', X: 'phuket taichung5 gaomei8', C: 'taichung5 gaomei8 phuket', O: 'mongolia kk10 murchison weddell uzbek tasmania yichun njapan labuan macau lombok tibet brunei wsichuan kashmir1 xinjiang kashmir2 kashgar kk9 caucasus tbilisi stans tunisia baltics vicfalls kalbarri whitehorse rioant whwinter peru yellowknife'};
+    var TO = {N: 'banff swissalps wanaka kk10 nepal peru rockym arthurs xinjiang taiwanr nz6 como westcoast alishan kk9 wsichuan southisland kashmir1 sichuancq kashmir2 finnor tibet gaomei8 patagonia yilan chongqing nzr yunnan norlap amboseli sydney7 bled11 snowy bled12 dali lucerne dunedin tasmania kashgar stans osaka morocco kyoto britain lourdes fenghuang jeju whwinter scotswiss yellowknife njapan taichung5 bhutan10 xian kalbarri uyuni yogya marrakech iceland hualien capetown tohoku kenya guizhou jiangnan', S: 'como labuan greece bali jeju kalbarri phuket adelaide lombok goldcoast bled12 melbgor kenting perth4 malta perth7 bled11 perth5 sydney11 southisland peru sydney7 norlap portitaly busan tunisia finnor westcoast huahin jeonju hualien dunedin yilan capetown jejuspring fujianr tbilisi srilankar lourdes pyeongchang njapan safrica taichung5 busanseoul gaomei8', A: 'kenya murchison labuan weddell adelaide vicfalls amboseli rioant safrica capetown whitehorse tasmania whwinter chengdu8 brunei finnor dunedin finparlon southisland norlap khaoyai sichuancq nepal cjapan sydney11 kk9 napier yellowknife', W: 'yellowknife norlap iceland weddell seoulwinter finparlon whwinter harbinne whitehorse rioant finnor snowy banff nzr patagonia westcoast scotswiss dali dunedin yunnan wsichuan xinjiang', G: 'tasmania takayama khaoyai mongolia murchison goldcoast yichun alishan pai qingjing pyeongchang bhutanr lombok macau kashmir1 wsichuan buenos bali kyushu rioant nagano dali taichung5 napier taiwanr melbgor gaomei8 bhutan10 baltics sydney11 vicfalls perth7 nepalbhutan indbhu adelaide', F: 'spain tbilisi napier melbourne sydney7 caucasus chongqing melbgor guangzhou nz6 qingjing southisland xian wanaka phuket jejuspring budapest sichuancq kyoto indbhu jordan khaoyai chengdu greece chengdu8 nepalbhutan hangzhou bled11 malta beijing bhutanr lucerne busan morocco safrica cappadocia capetown yilan yunnan patagonia seoulwinter finparlon harbinne uyuni baltics portitaly pai', M: 'mongolia hoian uzbek takayama morocco jeonju hangzhou5 cappadocia kashgar nagano fenghuang guizhou jiangnan dali gzjdz scotswiss cjapan xian lucerne chengdu njapan kashmir2 qingjing hzsuzhou kashmir1 yilan kyoto portitaly kenting srilankar stans suzhou bhutanr kyushu yunnan kenya fujianr caucasus xinjiang kk9 hualien uyuni peru kk10 nzr bhutan10 spain seoul osaka jeju taichung5 tohoku gaomei8', H: 'egyptnile jordan siemreap greece uzbek hoian seoul yogya beijing budapest malta caucasus baltics busan xian britain morocco tunisia macau stans fujianr spain cappadocia indbhu tbilisi uyuni kanchanaburi patagonia jeonju hangzhou5 nyquebec seoulwinter harbinne lucerne kashgar bled12 hzsuzhou bled11 scotswiss xinjiang srilankar jiangnan kyushu swissalps suzhou portitaly yunnan osaka gzjdz kashmir1 tibet marrakech guizhou kashmir2 fenghuang guangzhou phuket como iceland chengdu8 finparlon hangzhou buenos', P: 'bhutanr siemreap kyoto srilankar lourdes yogya tibet chiangrai egyptnile nepalbhutan caucasus bali tohoku bhutan10 brunei dubai malta beijing busanseoul indbhu tbilisi nagano greece jordan nepal cjapan wsichuan cappadocia mongolia lombok hzsuzhou huahin guangzhou budapest qingjing britain', D: 'jordan uzbek tunisia mongolia morocco dubai stans marrakech kashgar xinjiang kalbarri perth5', R: 'takayama budapest njapan kyushu tohoku finparlon osaka hualien tunisia whitehorse marrakech cappadocia nagano siemreap harbinne fenghuang jiangnan', X: 'phuket perth5 taichung5 gaomei8', C: 'taichung5 perth5 gaomei8 phuket', O: 'mongolia kk10 murchison weddell uzbek tasmania yichun njapan labuan macau lombok tibet brunei wsichuan kashmir1 xinjiang kashmir2 kashgar kk9 caucasus tbilisi stans tunisia baltics vicfalls kalbarri whitehorse rioant whwinter peru yellowknife'};
     var ALLO = 'kenya swissalps takayama jordan bali mongolia caucasus morocco uzbek xinjiang stans kashgar cappadocia tunisia tibet tbilisi greece finnor rioant malta phuket budapest patagonia tohoku perth5 labuan murchison melbgor weddell yogya siemreap como spain adelaide alishan hoian egyptnile goldcoast kashmir1 wsichuan njapan bhutanr kyoto kashmir2 kyushu norlap nagano bled11 finparlon bhutan10 tasmania southisland whitehorse peru whwinter dali qingjing lombok fenghuang indbhu xian srilankar kk9 marrakech capetown kalbarri yellowknife beijing busan khaoyai sichuancq jeonju nepal harbinne taichung5 kk10 jiangnan baltics macau bled12 sydney7 westcoast uyuni fujianr jeju nepalbhutan guangzhou seoulwinter britain guizhou lourdes safrica vicfalls napier chongqing kenting dubai hangzhou5 taiwanr gzjdz iceland yichun amboseli wanaka banff nz6 seoul pai perth7 kanchanaburi melbourne chiangrai perth4 arthurs rockym yunnan yilan lucerne osaka hualien portitaly scotswiss dunedin brunei gaomei8 nzr chengdu8 cjapan snowy hzsuzhou sydney11 chengdu busanseoul huahin suzhou jejuspring buenos hangzhou pyeongchang nyquebec';
     Object.keys(TO).forEach(function (L) { TO[L] = TO[L].split(' '); });
     ALLO = ALLO.split(' ');
